@@ -480,6 +480,8 @@ Interested in Artificial Intelligence, Machine Learning, Deep Learning, Natural 
 <div align="center">
 
   ### 🔬 Research Interests
+
+  📊 Data Analysis •
   
 ### Connect With Me
 
