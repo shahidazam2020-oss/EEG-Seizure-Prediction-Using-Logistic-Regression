@@ -464,11 +464,13 @@ Potential directions for extending this project include:
 
 ### Shahid Azam
 
-**MS Computer Science | Artificial Intelligence**
+**MS Computer Science Student**
+**Specialization in Artificial Intelligence**
 
 Institute of Management Sciences, Peshawar, Pakistan
 
 Interested in Artificial Intelligence, Machine Learning, Deep Learning, Natural Language Processing, and research-oriented software development.
+
 
 ### Connect With Me
 
