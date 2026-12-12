@@ -477,7 +477,8 @@ Interested in Artificial Intelligence, Machine Learning, Deep Learning, Natural 
 - 📬 **Contact:** shahidazam2020@gmail.com
 - <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" width="18" height="18" valign="middle" /> WhatsApp: <a href="https://wa.me/+923412772594" target="_blank">Chat on WhatsApp</a>
 
-
+<div align="center">
+  
 ### Connect With Me
 
 - 💻 GitHub: [shahidazam2020-oss](https://github.com/shahidazam2020-oss)
