@@ -483,7 +483,7 @@ Interested in Artificial Intelligence, Machine Learning, Deep Learning, Natural 
 
   📊 Data Analysis •  🔬 Research • 🤖 Machine Learning • 🔐 Cybersecurity • 🌐 IoT
 
-`Artificial Intelligence`  · `Machine Learning` · `Deep Learning`
+`Artificial Intelligence`  · `Machine Learning` · `Deep Learning` · `Healthcare AI`
 
   ---
 ### Connect With Me
