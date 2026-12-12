@@ -541,4 +541,4 @@ If this project helps you understand machine learning for healthcare prediction,
  <strong>Made with ❤️ by Shahid Azam</strong>
 </p>
 
-[⬆ Back to Top](#-🧠 EEG Signal Classification Using Machine Learning)
+[⬆️ Back to Top](#-eeg-signal-classification-using-machine-learning)
