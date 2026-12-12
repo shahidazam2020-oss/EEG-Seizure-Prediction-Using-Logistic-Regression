@@ -481,7 +481,7 @@ Interested in Artificial Intelligence, Machine Learning, Deep Learning, Natural 
 
   ### 🔬 Research Interests
 
-  📊 Data Analysis •  🔬 Research • 
+  📊 Data Analysis •  🔬 Research • 🤖 Machine Learning •
   
 ### Connect With Me
 
