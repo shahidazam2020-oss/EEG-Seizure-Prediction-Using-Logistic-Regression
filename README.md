@@ -1,75 +1,175 @@
 <div align="center">
 
-  <a href="https://github.com/shahidazam2020-oss/EEG-Seizure-Prediction-Using-Logistic-Regression/stargazers">
-    <img src="https://img.shields.io/github/stars/shahidazam2020-oss/EEG-Seizure-Prediction-Using-Logistic-Regression?style=social" alt="GitHub Stars">
-  </a>
-  <a href="https://github.com/shahidazam2020-oss/EEG-Seizure-Prediction-Using-Logistic-Regression/forks">
-    <img src="https://img.shields.io/github/forks/shahidazam2020-oss/EEG-Seizure-Prediction-Using-Logistic-Regression?style=social" alt="GitHub Forks">
-  </a>
-  <a href="https://github.com/shahidazam2020-oss/EEG-Seizure-Prediction-Using-Logistic-Regression/commits">
-    <img src="https://img.shields.io/github/last-commit/shahidazam2020-oss/EEG-Seizure-Prediction-Using-Logistic-Regression?style=flat-square" alt="GitHub Last Commit">
-  </a>
-
-  ---
-# 🧠 EEG Signal Classification Using Machine Learning
+# 🧠 EEG SIGNAL CLASSIFICATION USING MACHINE LEARNING
 
 ### A Comparative Study of Logistic Regression, Feature Engineering, Regularization & Class Imbalance Handling
 
 <p>
-  <img src="https://img.shields.io/badge/Python-3.x-blue?style=for-the-badge&logo=python&logoColor=white">
-  <img src="https://img.shields.io/badge/Machine%20Learning-Classification-orange?style=for-the-badge">
-  <img src="https://img.shields.io/badge/Model-Logistic%20Regression-green?style=for-the-badge">
-  <img src="https://img.shields.io/badge/Domain-EEG%20Signal%20Analysis-purple?style=for-the-badge">
-  <img src="https://img.shields.io/badge/Research-Experimental-lightgrey?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Python-3.x-blue?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/Machine%20Learning-Classification-purple?style=for-the-badge" alt="Machine Learning">
+  <img src="https://img.shields.io/badge/Algorithm-Logistic%20Regression-orange?style=for-the-badge" alt="Logistic Regression">
+  <img src="https://img.shields.io/badge/Domain-EEG%20Analysis-green?style=for-the-badge" alt="EEG Analysis">
 </p>
 
 <p>
-  <a href="#overview">Overview</a> •
-  <a href="#datasets">Datasets</a> •
-  <a href="#methodology">Methodology</a> •
-  <a href="#experiments">Experiments</a> •
-  <a href="#results">Results</a> •
-  <a href="#installation">Installation</a>
+  <img src="https://img.shields.io/github/stars/shahidazam2020-oss/EEG-Seizure-Prediction-Using-Logistic-Regression?style=social" alt="GitHub Stars">
+  <img src="https://img.shields.io/github/forks/shahidazam2020-oss/EEG-Seizure-Prediction-Using-Logistic-Regression?style=social" alt="GitHub Forks">
+  <img src="https://img.shields.io/github/last-commit/shahidazam2020-oss/EEG-Seizure-Prediction-Using-Logistic-Regression?style=flat-square" alt="Last Commit">
+  <img src="https://img.shields.io/github/repo-size/shahidazam2020-oss/EEG-Seizure-Prediction-Using-Logistic-Regression?style=flat-square" alt="Repository Size">
 </p>
 
-**An experimental machine learning study exploring how preprocessing, feature representation, regularization, and class imbalance strategies influence EEG classification performance.**
+<p>
+  <a href="https://github.com/shahidazam2020-oss/EEG-Seizure-Prediction-Using-Logistic-Regression">
+    <img src="https://img.shields.io/badge/VIEW%20REPOSITORY-GitHub-black?style=for-the-badge&logo=github" alt="View Repository">
+  </a>
+  <a href="https://github.com/shahidazam2020-oss/EEG-Seizure-Prediction-Using-Logistic-Regression/archive/refs/heads/main.zip">
+    <img src="https://img.shields.io/badge/DOWNLOAD-PROJECT%20ZIP-blue?style=for-the-badge&logo=github" alt="Download Project">
+  </a>
+</p>
 
+**Exploring the impact of preprocessing, feature representation, regularization, and class imbalance on EEG classification performance.**
 
 </div>
 
 ---
 
-## 📌 Project Overview
+## 📌 Table of Contents
 
-This project investigates the application of Machine Learning techniques to EEG (Electroencephalography) signal classification using **Logistic Regression**.
+- [Overview](#-project-overview)
+- [Research Objectives](#-research-objectives)
+- [Key Features](#-key-features)
+- [Dataset Overview](#-dataset-overview)
+- [Technology Stack](#-technology-stack)
+- [Project Workflow](#-project-workflow)
+- [Data Preprocessing](#-data-preprocessing)
+- [Experimental Pipelines](#-experimental-pipelines)
+- [Machine Learning Model](#-machine-learning-model)
+- [Model Evaluation](#-model-evaluation)
+- [Experimental Results](#-experimental-results)
+- [Research Findings](#-key-research-findings)
+- [Repository Structure](#-repository-structure)
+- [Installation](#-installation-and-setup)
+- [Execution Guide](#-execution-guide)
+- [Skills Demonstrated](#-skills-demonstrated)
+- [Limitations](#-project-limitations)
+- [Future Improvements](#-future-improvements)
+- [About the Developer](#-about-the-developer)
+- [Connect With Me](#-connect-with-me)
+- [Contributing](#-contributing)
+- [License](#-license)
 
-The primary objective is to evaluate how different data preprocessing strategies, feature engineering techniques, dimensionality reduction methods, regularization approaches, and class imbalance techniques affect classification performance.
+---
 
-The experiments examine EEG datasets and compare different feature-processing pipelines to understand their influence on predictive performance.
+## 🎯 Project Overview
 
-> **Research Focus:** Understanding the impact of feature representation and preprocessing decisions on machine learning classification of EEG signals.
+This project investigates the application of **Machine Learning techniques to EEG (Electroencephalography) signal classification**, using Logistic Regression as the primary classification algorithm.
+
+The main objective is to investigate how different preprocessing strategies, feature engineering techniques, dimensionality reduction methods, regularization approaches, and class imbalance handling techniques influence classification performance.
+
+The project compares alternative feature-processing pipelines and evaluates their performance using multiple machine learning metrics.
+
+### 🔬 Research Focus
+
+- EEG signal data exploration.
+- Feature engineering and transformation.
+- Data preprocessing and standardization.
+- Feature selection and dimensionality reduction.
+- Logistic Regression classification.
+- L1, L2, and Elastic Net regularization.
+- Class imbalance handling.
+- Comparative experimental evaluation.
+
+> **Research Note:** This is an educational and experimental EEG classification project. It is not a clinically validated seizure prediction, diagnosis, or treatment system.
 
 ---
 
 ## 🎯 Research Objectives
 
-- Analyze EEG datasets using Python.
-- Perform data cleaning and preprocessing.
-- Handle missing values and standardize EEG features.
-- Apply rolling-window smoothing for denoising.
-- Compare alternative feature-processing pipelines.
-- Implement Logistic Regression as the baseline classifier.
-- Investigate underfitting and overfitting.
-- Compare L1, L2, and Elastic Net regularization.
-- Evaluate class imbalance handling strategies.
-- Compare models using Accuracy, F1 Score, and PR AUC.
-- Identify the most effective experimental configuration.
+| No. | Research Objective |
+|:---:|---|
+| 01 | Analyze EEG datasets using Python. |
+| 02 | Perform data cleaning and preprocessing. |
+| 03 | Handle missing values and standardize EEG features. |
+| 04 | Apply rolling-window smoothing for denoising. |
+| 05 | Compare alternative feature-processing pipelines. |
+| 06 | Implement Logistic Regression as the baseline classifier. |
+| 07 | Investigate underfitting and overfitting. |
+| 08 | Compare L1, L2, and Elastic Net regularization. |
+| 09 | Evaluate class imbalance handling strategies. |
+| 10 | Compare classification performance using Accuracy, F1 Score, and PR AUC. |
+| 11 | Identify effective experimental configurations. |
 
 ---
 
-## 🗂️ Dataset Overview
+## ✨ Key Features
 
-**The project examines three EEG datasets.**
+<table>
+<tr>
+<td width="50%">
+
+### 🧠 EEG Analysis
+- EEG dataset exploration
+- Multi-channel EEG measurements
+- Seizure-related classification
+- EEG feature analysis
+
+</td>
+<td width="50%">
+
+### ⚙️ Data Preprocessing
+- Missing value imputation
+- Feature standardization
+- Rolling-window smoothing
+- Feature transformation
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+### 🔬 Feature Engineering
+- Statistical feature extraction
+- Variance threshold selection
+- Principal Component Analysis
+- Feature dimensionality reduction
+
+</td>
+<td width="50%">
+
+### 🤖 Machine Learning
+- Logistic Regression
+- L1 regularization
+- L2 regularization
+- Elastic Net regularization
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+### ⚖️ Imbalance Handling
+- Class weighting
+- SMOTE
+- Random undersampling
+
+</td>
+<td width="50%">
+
+### 📊 Model Evaluation
+- Accuracy
+- F1 Score
+- Precision-Recall AUC
+- Experimental comparison
+
+</td>
+</tr>
+</table>
+
+---
+
+## 📂 Dataset Overview
+
+The project examines three EEG-related datasets for classification and experimental analysis.
 
 | Dataset | Samples | Features | Purpose |
 |---|---:|---:|---|
@@ -77,36 +177,37 @@ The experiments examine EEG datasets and compare different feature-processing pi
 | Epileptic Seizure Recognition | 11,500 | 178 | Seizure vs. non-seizure classification |
 | EEG Eye State | 14,980 | 14 | Eyes-open vs. eyes-closed classification |
 
-### Dataset Details
+### 1. EEG Dataset
 
-**1. EEG Dataset**
+Contains measurements from multiple EEG electrode channels, including:
 
-**Contains measurements from multiple EEG electrode channels, including Fp1, AF3, F3, F7, FC5, C3, T7, CP5, Cz, C4, T8, P4, P8, and O2.**
+`Fp1`, `AF3`, `F3`, `F7`, `FC5`, `C3`, `T7`, `CP5`, `Cz`, `C4`, `T8`, `P4`, `P8`, and `O2`.
 
-**2. Epileptic Seizure Recognition Dataset**
+### 2. Epileptic Seizure Recognition Dataset
 
-**Contains 178 signal features and a target variable `y`.**
+Contains 178 signal features and a target variable named `y`.
 
-**For the binary classification experiment:**
+For the binary classification experiment:
 
-- `1` – Seizure class
-- `0` – Non-seizure classes
+- `1` — Seizure class
+- `0` — Non-seizure classes
 
-**3. EEG Eye State Dataset**
+### 3. EEG Eye State Dataset
 
-**The main classification dataset contains measurements from 14 EEG channels.**
+Contains measurements from 14 EEG channels.
 
 Target variable: `eyeDetection`
 
-- `0` – Eyes closed
-- `1` – Eyes open
+- `0` — Eyes closed
+- `1` — Eyes open
 
-**Class distribution:**
+**Class Distribution**
 
 | Class | Samples |
 |---|---:|
 | Eyes Closed (0) | 8,257 |
 | Eyes Open (1) | 6,723 |
+| **Total** | **14,980** |
 
 ---
 
@@ -123,129 +224,143 @@ Target variable: `eyeDetection`
 | Jupyter Notebook | Experimental development |
 | Kaggle | Dataset and notebook environment |
 
+### Technology Badges
+
+<p>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
+<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white">
+<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white">
+<img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=plotly&logoColor=white">
+<img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white">
+<img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white">
+<img src="https://img.shields.io/badge/Kaggle-20BEFF?style=flat-square&logo=kaggle&logoColor=white">
+</p>
+
 ---
 
-## 🔬 Research Methodology
+## 🔄 Project Workflow
 
-**The experimental workflow consists of data preparation, feature processing, model training, and performance evaluation.**
+The project follows a structured machine learning workflow.
 
-```text
-              EEG DATASETS
-                   │
-                   ▼
-             DATA LOADING
-                   │
-                   ▼
-             DATA CLEANING
-                   │
-                   ▼
-          MISSING VALUE HANDLING
-                   │
-                   ▼
-            STANDARDIZATION
-                   │
-          ┌────────┴────────┐
-          ▼                 ▼
-      PIPELINE A         PIPELINE B
-          │                 │
-    Rolling Smoothing  Statistical Features
-          │                 │
-    Variance Threshold      PCA
-          │                 │
-          └────────┬────────┘
-                   ▼
-          LOGISTIC REGRESSION
-                   │
-                   ▼
-             MODEL EVALUATION
-                   │
-          ┌────────┼────────┐
-          ▼        ▼        ▼
-       Accuracy    F1     PR AUC
+```mermaid
+flowchart TD
+    A["EEG Datasets"] --> B["Data Loading"]
+    B --> C["Data Exploration"]
+    C --> D["Data Cleaning"]
+    D --> E["Missing Value Handling"]
+    E --> F["Feature Standardization"]
+    F --> G{"Feature Processing"}
+    G --> H["Pipeline A: Original Features"]
+    G --> I["Pipeline B: Statistical Features"]
+    H --> J["Variance Threshold"]
+    I --> K["PCA: 95% Variance"]
+    J --> L["Logistic Regression"]
+    K --> L
+    L --> M["Regularization Experiments"]
+    M --> N["Class Imbalance Experiments"]
+    N --> O["Model Evaluation"]
+    O --> P["Comparative Results"]
 ```
 
 ---
 
 ## ⚙️ Data Preprocessing
 
-### Missing Value Handling
+Data preprocessing is an important stage of the experimental workflow.
 
-**Mean imputation is used to handle missing numerical values.**
+### 1. Missing Value Handling
+
+Mean imputation is used to handle missing numerical values.
 
 ```python
 df = df.fillna(df.mean())
 ```
 
-### Feature Standardization
+### 2. Feature Standardization
 
-**EEG features are standardized using `StandardScaler`.**
+EEG features are standardized using `StandardScaler`.
 
 ```python
 from sklearn.preprocessing import StandardScaler
 
 scaler = StandardScaler()
+
 X_scaled = scaler.fit_transform(X)
 ```
 
-### Signal Denoising
+### 3. Signal Denoising
 
-**Rolling-window smoothing is applied to reduce short-term fluctuations in the EEG measurements.**
+Rolling-window smoothing is applied to reduce short-term fluctuations in EEG measurements.
+
+### 4. Feature Processing
+
+Alternative feature-processing approaches are investigated to evaluate their impact on classification performance.
 
 ---
 
-## 🧪 Experimental Pipelines
+## 🔬 Experimental Pipelines
 
-### Pipeline A – Original EEG Feature Processing
+The project investigates two different feature-processing pipelines.
 
-**This pipeline focuses on preserving the original EEG feature representation.**
+### Pipeline A — Original EEG Feature Processing
 
-```text
-Original EEG Features
-        │
-        ▼
-Standardization
-        │
-        ▼
-Rolling Window Smoothing
-        │
-        ▼
-Variance Threshold
-        │
-        ▼
-Logistic Regression
+This pipeline focuses on preserving the original EEG feature representation.
+
+```mermaid
+flowchart TD
+    A["Original EEG Features"] --> B["Standardization"]
+    B --> C["Rolling Window Smoothing"]
+    C --> D["Variance Threshold"]
+    D --> E["14 Retained Features"]
+    E --> F["Logistic Regression"]
+    F --> G["Classification Results"]
 ```
 
-- Rolling window size: 3
-- Feature selection: Variance Threshold
-- Retained features: 14
+**Experimental Configuration**
 
-### Pipeline B – Statistical Feature Extraction and PCA
+| Component | Configuration |
+|---|---|
+| Input | Original EEG features |
+| Standardization | StandardScaler |
+| Smoothing | Rolling window |
+| Window Size | 3 |
+| Feature Selection | Variance Threshold |
+| Retained Features | 14 |
+| Classifier | Logistic Regression |
 
-**This pipeline extracts statistical information and applies dimensionality reduction.**
+### Pipeline B — Statistical Feature Extraction and PCA
 
-```text
-Original EEG Features
-        │
-        ▼
-Statistical Feature Extraction
-        │
-        ▼
-Mean | Standard Deviation
-Maximum | Minimum | Range
-        │
-        ▼
-Standardization
-        │
-        ▼
-PCA (95% Variance)
-        │
-        ▼
-Logistic Regression
+This pipeline extracts statistical information and applies dimensionality reduction.
+
+```mermaid
+flowchart TD
+    A["Original EEG Measurements"] --> B["Statistical Feature Extraction"]
+    B --> C["Mean, Standard Deviation"]
+    C --> D["Maximum, Minimum, Range"]
+    D --> E["Standardization"]
+    E --> F["PCA: 95% Variance"]
+    F --> G["2 Principal Components"]
+    G --> H["Logistic Regression"]
+    H --> I["Classification Results"]
 ```
 
-**The original 14 EEG measurements are transformed into five statistical features, followed by PCA.**
+**Extracted Statistical Features**
 
-Final representation: **2 principal components**.
+- Mean
+- Standard Deviation
+- Maximum
+- Minimum
+- Range
+
+| Component | Configuration |
+|---|---|
+| Input | Original EEG measurements |
+| Feature Extraction | Statistical features |
+| Extracted Features | 5 |
+| Dimensionality Reduction | PCA |
+| Explained Variance Target | 95% |
+| Final Representation | 2 principal components |
+| Classifier | Logistic Regression |
 
 ---
 
@@ -253,7 +368,23 @@ Final representation: **2 principal components**.
 
 ### Logistic Regression
 
-**Logistic Regression is used as the baseline classification algorithm.**
+Logistic Regression is used as the baseline classification algorithm.
+
+It estimates the probability of a class using a logistic function.
+
+**Logistic Function**
+
+```math
+P(y=1|x)=\frac{1}{1+e^{-z}}
+```
+
+Where:
+
+- `P(y=1|x)` represents the predicted probability.
+- `z` represents the linear combination of input features.
+- `e` is the exponential constant.
+
+### Model Implementation
 
 ```python
 from sklearn.linear_model import LogisticRegression
@@ -265,7 +396,7 @@ model.fit(X_train, y_train)
 
 ### Training and Testing
 
-**The dataset is divided using an 80:20 stratified train-test split.**
+The dataset is divided using an 80:20 stratified train-test split.
 
 ```python
 from sklearn.model_selection import train_test_split
@@ -283,17 +414,52 @@ X_train, X_test, y_train, y_test = train_test_split(
 
 ## 📊 Model Evaluation Metrics
 
+The project uses multiple evaluation metrics to compare classification performance.
+
 | Metric | Purpose |
 |---|---|
-| Accuracy | Overall classification correctness |
-| F1 Score | Balance between precision and recall |
-| PR AUC | Precision-recall performance across thresholds |
+| Accuracy | Measures overall classification correctness |
+| F1 Score | Balances precision and recall |
+| PR AUC | Evaluates precision-recall performance across thresholds |
 
-The evaluation emphasizes F1 Score and PR AUC alongside accuracy to provide a broader view of classification performance.
+### Evaluation Formulas
+
+**Accuracy**
+
+```math
+Accuracy=\frac{TP+TN}{TP+TN+FP+FN}
+```
+
+**Precision**
+
+```math
+Precision=\frac{TP}{TP+FP}
+```
+
+**Recall**
+
+```math
+Recall=\frac{TP}{TP+FN}
+```
+
+**F1 Score**
+
+```math
+F1=2\times\frac{Precision\times Recall}{Precision+Recall}
+```
+
+Where:
+
+- `TP` — True Positives
+- `TN` — True Negatives
+- `FP` — False Positives
+- `FN` — False Negatives
 
 ---
 
-## 🧬 Experimental Investigations
+## 🧪 Experimental Results
+
+The following results are taken from the experiments documented in the project.
 
 ### 1. Pipeline Comparison
 
@@ -302,18 +468,20 @@ The evaluation emphasizes F1 Score and PR AUC alongside accuracy to provide a br
 | Pipeline A | 58.01% | 0.435 | 0.572 |
 | Pipeline B | 55.31% | 0.210 | 0.489 |
 
-**Finding:** Pipeline A performs better than Pipeline B in all three reported metrics.
+**Observation:** Pipeline A performed better than Pipeline B across all three reported evaluation metrics.
 
-**This suggests that aggressive feature compression may discard useful information from the original EEG measurements.**
+This suggests that aggressive feature compression may discard useful information from the original EEG measurements.
 
-### 2. Underfitting and Overfitting
+### 2. Underfitting and Overfitting Investigation
 
 The regularization parameter `C` is investigated to understand its effect on model performance.
 
 | Experiment | C | Accuracy | F1 Score |
 |---|---:|---:|---:|
 | Underfitting | 0.001 | 56.74% | 0.238 |
-| Overfitting experiment | 1000 | 64.25% | 0.554 |
+| Overfitting Experiment | 1000 | 64.25% | 0.554 |
+
+**Observation:** The experiments demonstrate how changing regularization strength influences model performance.
 
 ### 3. Regularization Comparison
 
@@ -325,27 +493,29 @@ Three regularization approaches are evaluated.
 | L2 | 58.01% | 0.435 |
 | Elastic Net | 57.34% | 0.426 |
 
-**Best reported approach: L1 Regularization**
+**Best Reported Approach: L1 Regularization**
 
 L1 regularization can reduce less useful model coefficients toward zero, providing a form of feature selection.
 
 ### 4. Class Imbalance Handling
 
-The following approaches are investigated:
+The project investigates three strategies for handling class imbalance.
 
 - Class Weighting
-- SMOTE (Synthetic Minority Oversampling Technique)
+- SMOTE
 - Random Undersampling
+
+**Experimental Comparison**
 
 | Method | F1 Score | PR AUC |
 |---|---:|---:|
 | Class Weighting | 0.533 | 0.570 |
 | SMOTE | 0.532 | 0.571 |
-| Undersampling | 0.536 | 0.568 |
+| Random Undersampling | 0.536 | 0.568 |
 
-**Observations:**
+**Observations**
 
-- Random undersampling achieved the highest F1 Score.
+- Random Undersampling achieved the highest F1 Score.
 - SMOTE achieved the highest PR AUC.
 - All three approaches produced relatively similar results.
 
@@ -353,13 +523,13 @@ The following approaches are investigated:
 
 ## 🏆 Key Research Findings
 
-| Research Area | Main Observation |
+| Research Area | Main Finding |
 |---|---|
 | Feature Representation | Pipeline A outperformed Pipeline B |
 | Feature Compression | Aggressive compression reduced performance |
 | Regularization | L1 achieved the best reported regularization results |
 | Class Imbalance | The three tested strategies produced similar results |
-| Preprocessing | Feature-processing decisions had a substantial influence on performance |
+| Preprocessing | Feature-processing decisions influenced classification performance |
 
 ### Overall Conclusion
 
@@ -367,29 +537,39 @@ The experiments demonstrate that preprocessing and feature representation are im
 
 Preserving the original EEG feature structure produced better results than the statistical feature extraction and PCA pipeline tested in this study.
 
-**Important:** This is an experimental machine learning project, not a clinically validated seizure-detection or diagnostic system.
+The results also highlight the importance of regularization and class imbalance handling when developing machine learning classification models.
+
+> **Important:** These experimental results should not be interpreted as evidence of clinical seizure prediction accuracy or medical diagnostic performance.
 
 ---
 
 ## 📁 Repository Structure
 
-The currently visible GitHub repository contains:
+The currently visible repository contains the following files:
 
 ```text
 EEG-Seizure-Prediction-Using-Logistic-Regression/
 │
-├── Major Assignment.rar
+├── 📦 Major Assignment.rar
 │
-└── README.md
+└── 📄 README.md
 ```
 
-The compressed archive contains the project materials. The README describes the main implementation notebook as:
+The compressed archive contains the project materials.
 
-`shahid-assignment(1).ipynb`
+**Main Implementation Notebook**
+
+```text
+shahid-assignment(1).ipynb
+```
+
+The notebook contains the experimental implementation and analysis described in this README.
 
 ---
 
-## 🚀 Installation and Execution
+## 🚀 Installation and Setup
+
+Follow these steps to run the project locally.
 
 ### 1. Clone the Repository
 
@@ -397,31 +577,60 @@ The compressed archive contains the project materials. The README describes the 
 git clone https://github.com/shahidazam2020-oss/EEG-Seizure-Prediction-Using-Logistic-Regression.git
 ```
 
-### 2. Navigate to the Project
+### 2. Navigate to the Project Directory
 
 ```bash
 cd EEG-Seizure-Prediction-Using-Logistic-Regression
 ```
 
-### 3. Install Dependencies
+### 3. Create a Virtual Environment (Recommended)
+
+```bash
+python -m venv venv
+```
+
+**Windows**
+
+```bash
+venv\Scripts\activate
+```
+
+**Linux / macOS**
+
+```bash
+source venv/bin/activate
+```
+
+### 4. Install Dependencies
 
 ```bash
 pip install numpy pandas matplotlib scikit-learn imbalanced-learn jupyter
 ```
 
-### 4. Extract the Project Archive
+### 5. Extract the Project Archive
 
-Extract `Major Assignment.rar` to access the project materials.
+Extract:
 
-### 5. Open the Notebook
+```text
+Major Assignment.rar
+```
 
-Open the main notebook using Jupyter Notebook, JupyterLab, VS Code, or Kaggle.
+Use an archive extraction utility to access the project materials.
 
-### 6. Configure Dataset Paths
+### 6. Open the Notebook
+
+Open the main notebook using:
+
+- Jupyter Notebook
+- JupyterLab
+- Visual Studio Code
+- Kaggle Notebook
+
+### 7. Configure Dataset Paths
 
 If running locally, update the original Kaggle dataset paths to match your local dataset locations.
 
-### 7. Execute the Notebook
+### 8. Execute the Notebook
 
 Run the notebook cells sequentially to reproduce the preprocessing, experiments, evaluation, and analysis.
 
@@ -429,19 +638,44 @@ Run the notebook cells sequentially to reproduce the preprocessing, experiments,
 
 ## 📚 Skills Demonstrated
 
-- EEG Signal Analysis
+### Technical Skills
+
+- Python Programming
 - Machine Learning
+- EEG Signal Analysis
 - Binary Classification
 - Data Cleaning and Preprocessing
 - Feature Engineering
 - Feature Selection
-- Principal Component Analysis (PCA)
+- Principal Component Analysis
 - Logistic Regression
 - Model Regularization
 - Class Imbalance Handling
 - Model Evaluation
 - Experimental Comparison
-- Python Programming
+- Data Visualization
+
+### Research Skills
+
+- Experimental Design
+- Comparative Analysis
+- Performance Evaluation
+- Research Documentation
+- Model Optimization
+- Analytical Problem Solving
+
+---
+
+## ⚠️ Project Limitations
+
+The project has several limitations that should be considered when interpreting the results.
+
+1. Logistic Regression is the primary classifier evaluated in the documented experiments.
+2. The experiments use an 80:20 stratified train-test split.
+3. Additional cross-validation experiments are not documented in the current README.
+4. Independent clinical validation is not established.
+5. The reported metrics represent experimental classification results, not clinical performance.
+6. The project should not be used for medical diagnosis, treatment, or clinical decision-making.
 
 ---
 
@@ -457,88 +691,117 @@ Potential directions for extending this project include:
 - Explore deep learning architectures for EEG classification.
 - Include confusion matrices, ROC curves, and precision-recall curves.
 - Evaluate performance on independent datasets.
+- Investigate explainable AI techniques for EEG classification.
+- Explore more robust patient-independent evaluation strategies.
 
 ---
 
 ## 👨‍💻 About the Developer
 
-### Shahid Azam
-
-**MS Computer Science Student**
-**Specialization in Artificial Intelligence**
-
-Institute of Management Sciences, Peshawar, Pakistan
-
-Interested in Artificial Intelligence, Machine Learning, Deep Learning, Natural Language Processing, and research-oriented software development.
-
-- 🎓 **Degree / Field:**  MS in Computer Science (Specialization in Artificial Intelligence)
-- 🏆 **Achievements:** Designed and executed 30+ machine learning and data visualization projects delivering actionable insights
-- 🎯 **Focus Areas:** Data Visualization, AI/ML, Big Data Mining
-- 📧 **Email:** shahidazam2020@gmail.com
-- <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" width="18" height="18" valign="middle" /> WhatsApp: <a href="https://wa.me/+923412772594" target="_blank">Chat on WhatsApp</a>
-
 <div align="center">
 
-  ### 🔬 Research Interests
+# Shahid Azam
 
-  📊 Data Analysis •  🔬 Research • 🤖 Machine Learning • 🔐 Cybersecurity • 🌐 IoT
+### MS Computer Science | Artificial Intelligence
 
-`Artificial Intelligence`  · `Machine Learning` · `Deep Learning` · `Healthcare AI` · `Predictive Modeling` · `Explainable AI` · `Natural Language Processing` · `Large Language Models` · `IOT`
+**Institute of Management Sciences, Peshawar, Pakistan**
 
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/shahidazam2020-oss)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/shahid-azam-mughal-787b58235)
-[![ResearchGate](https://img.shields.io/badge/ResearchGate-Profile-00CCBB?style=for-the-badge&logo=researchgate)](https://www.researchgate.net/profile/Shahid-Azam-5)
-[![ORCID](https://img.shields.io/badge/ORCID-Profile-A6CE39?style=for-the-badge&logo=orcid)](https://orcid.org/0009-0001-6825-8863)
+</div>
+
+I am interested in Artificial Intelligence, Machine Learning, Deep Learning, Natural Language Processing, and research-oriented software development.
+
+My work focuses on developing practical machine learning solutions, exploring research problems, and building projects that demonstrate the application of AI and computational techniques to real-world challenges.
+
+### Areas of Interest
+
+- Artificial Intelligence
+- Machine Learning
+- Deep Learning
+- Healthcare AI
+- Natural Language Processing
+- Large Language Models
+- Explainable AI
+- Predictive Modeling
+- Cybersecurity
+- Internet of Things
 
 ---
 
-## 📜 License and Academic Use
-
-This repository is intended for educational, academic, and experimental research purposes.
-
-Please provide appropriate attribution when reusing the project or its materials. Check the repository for any applicable dataset licensing requirements.
-
----
+## 🌐 Connect With Me
 
 <div align="center">
 
-### ⭐ Support This Project
+<a href="https://www.linkedin.com/in/shahid-azam-mughal-787b58235">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn">
+</a>
 
-If you find this project useful, consider giving the repository a star.
+<a href="https://github.com/shahidazam2020-oss">
+<img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" alt="GitHub">
+</a>
 
-**Explore • Learn • Experiment • Contribute**
+<a href="https://www.researchgate.net/profile/Shahid-Azam-5">
+<img src="https://img.shields.io/badge/ResearchGate-Profile-00CCBB?style=for-the-badge&logo=researchgate&logoColor=white" alt="ResearchGate">
+</a>
 
-🧠 *Advancing Machine Learning Research Through EEG Signal Analysis*
+<a href="https://orcid.org/0009-0001-6825-8863">
+<img src="https://img.shields.io/badge/ORCID-Profile-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID">
+</a>
+
+<a href="https://t.me/shahiduoch">
+<img src="https://img.shields.io/badge/Telegram-Contact-26A5E4?style=for-the-badge&logo=telegram" alt="Telegram">
+</a>
+
+<a href="mailto:shahidazam2020@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail">
+</a>
 
 </div>
 
 ---
-# ⭐ If You Find This Project Useful
 
-If this project helps you understand machine learning for healthcare prediction, consider:
+## 🤝 Contributing
 
-⭐ **Starring the repository**
+Contributions, suggestions, and improvements are welcome.
 
-🍴 **Forking the project**
+To contribute:
 
-🐛 **Opening an issue**
+1. Fork this repository.
+2. Create a new feature branch.
+3. Make your improvements.
+4. Commit your changes.
+5. Submit a pull request.
 
-💡 **Sharing suggestions**
-
-🤝 **Contributing improvements**
+You can also open an issue to report bugs or suggest improvements.
 
 ---
-<p align="center">
-  <b>🧠 Learn Machine Learning • 💻 Build Models • 📊 Analyze Data • 🚀 Create Projects</b>
-</p>
 
+## 📜 License
 
-<p align="center">
-  Made with ❤️ for learning, experimentation, and continuous improvement.
-</p>
+This repository is intended for educational, academic, and experimental research purposes.
 
-<p align="center">
- <strong>Made with ❤️ by Shahid Azam</strong>
-</p>
+Please provide appropriate attribution when reusing project materials. Check the repository and the original dataset sources for applicable licensing and citation requirements.
 
-[⬆️ Back to Top](#-eeg-signal-classification-using-machine-learning)
+---
+
+## ⭐ Support This Project
+
+If you find this project useful, consider supporting it:
+
+- ⭐ Star this repository.
+- 🍴 Fork the project.
+- 🐛 Report issues.
+- 💡 Share suggestions.
+- 🤝 Contribute improvements.
+
+<div align="center">
+
+### 🧠 Explore EEG Signals
+### 🤖 Build Machine Learning Models
+### 📊 Evaluate Experimental Results
+### 🚀 Advance AI Research
+
+**Made with ❤️ by Shahid Azam**
+
+[⬆ Back to Top](#-eeg-signal-classification-using-machine-learning)
+
+</div>
