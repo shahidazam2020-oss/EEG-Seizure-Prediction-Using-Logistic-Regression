@@ -1239,5 +1239,3 @@ Your support and academic engagement are appreciated!
 **Built with ❤️ for Machine Learning and EEG Research**
 
 <a href="#-eeg-signal-classification-using-machine-learning">⬆️ Back to Top</a>
-
-\/p>
