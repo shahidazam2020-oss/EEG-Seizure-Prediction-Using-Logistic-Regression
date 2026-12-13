@@ -1164,26 +1164,26 @@ I welcome opportunities for academic collaboration, research discussions, and pr
 
 # 🔗 Contact & Professional Profiles
 
-\<p align="center">
-&#x20; \<a href="[https://www.linkedin.com/in/shahid-azam-mughal-787b58235](https://www.linkedin.com/in/shahid-azam-mughal-787b58235)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn">
-&#x20; \</a>
-&#x20; \<a href="[https://github.com/shahidazam2020-oss](https://github.com/shahidazam2020-oss)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub">
-&#x20; \</a>
-&#x20; \<a href="[https://www.researchgate.net/profile/Shahid-Azam-5](https://www.researchgate.net/profile/Shahid-Azam-5)">
-&#x20;   \<img src="[https://img.shields.io/badge/ResearchGate-Profile-00CCBB?style=for-the-badge&logo=researchgate&logoColor=white](https://img.shields.io/badge/ResearchGate-Profile-00CCBB?style=for-the-badge\&logo=researchgate\&logoColor=white)" alt="ResearchGate">
-&#x20; \</a>
-&#x20; \<a href="[https://orcid.org/0009-0001-6825-8863](https://orcid.org/0009-0001-6825-8863)">
-&#x20;   \<img src="[https://img.shields.io/badge/ORCID-Profile-A6CE39?style=for-the-badge&logo=orcid&logoColor=white](https://img.shields.io/badge/ORCID-Profile-A6CE39?style=for-the-badge\&logo=orcid\&logoColor=white)" alt="ORCID">
-&#x20; \</a>
-&#x20; \<a href="[https://t.me/shahiduoch](https://t.me/shahiduoch)">
-&#x20;   \<img src="[https://img.shields.io/badge/Telegram-Contact-26A5E4?style=for-the-badge&logo=telegram&logoColor=white](https://img.shields.io/badge/Telegram-Contact-26A5E4?style=for-the-badge\&logo=telegram\&logoColor=white)" alt="Telegram">
-&#x20; \</a>
-&#x20; \<a href="mailto\:shahidazam2020\@gmail.com">
-&#x20;   \<img src="[https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Gmail">
-&#x20; \</a>
-\</p>
+<p align="center">
+&#x20; <a href="[https://www.linkedin.com/in/shahid-azam-mughal-787b58235](https://www.linkedin.com/in/shahid-azam-mughal-787b58235)">
+&#x20;   <img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn">
+&#x20; </a>
+&#x20; <a href="[https://github.com/shahidazam2020-oss](https://github.com/shahidazam2020-oss)">
+&#x20;   <img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub">
+&#x20; </a>
+&#x20; <a href="[https://www.researchgate.net/profile/Shahid-Azam-5](https://www.researchgate.net/profile/Shahid-Azam-5)">
+&#x20;   <img src="[https://img.shields.io/badge/ResearchGate-Profile-00CCBB?style=for-the-badge&logo=researchgate&logoColor=white](https://img.shields.io/badge/ResearchGate-Profile-00CCBB?style=for-the-badge\&logo=researchgate\&logoColor=white)" alt="ResearchGate">
+&#x20; </a>
+&#x20; <a href="[https://orcid.org/0009-0001-6825-8863](https://orcid.org/0009-0001-6825-8863)">
+&#x20;   <img src="[https://img.shields.io/badge/ORCID-Profile-A6CE39?style=for-the-badge&logo=orcid&logoColor=white](https://img.shields.io/badge/ORCID-Profile-A6CE39?style=for-the-badge\&logo=orcid\&logoColor=white)" alt="ORCID">
+&#x20; </a>
+&#x20; <a href="[https://t.me/shahiduoch](https://t.me/shahiduoch)">
+&#x20;   <img src="[https://img.shields.io/badge/Telegram-Contact-26A5E4?style=for-the-badge&logo=telegram&logoColor=white](https://img.shields.io/badge/Telegram-Contact-26A5E4?style=for-the-badge\&logo=telegram\&logoColor=white)" alt="Telegram">
+&#x20; </a>
+&#x20; <a href="mailto\:shahidazam2020\@gmail.com">
+&#x20;   <img src="[https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Gmail">
+&#x20; </a>
+</p>
 
 ---
 
