@@ -1,31 +1,59 @@
-# 🧠 EEG Signal Classification Using Machine Learning
+<h1 align="center">🧠 EEG Signal Classification Using Machine Learning</h1>
 
-### A Comparative Study of Logistic Regression, Data Preprocessing, Feature Engineering, Regularization & Class Imbalance Handling
+<h3 align="center">
+A Comparative Study of Logistic Regression, Data Preprocessing, Feature Engineering, Regularization & Class Imbalance Handling
+</h3>
 
-**EEG Signal Analysis • Feature Processing • Predictive Modeling • Experimental Evaluation**
+<p align="center">
+  <b>EEG Signal Analysis • Feature Processing • Predictive Modeling • Experimental Evaluation</b>
+</p>
 
-\<p align="center">   \<a href="[https://github.com/shahidazam2020-oss/EEG-Seizure-Prediction-Using-Logistic-Regression](https://github.com/shahidazam2020-oss/EEG-Seizure-Prediction-Using-Logistic-Regression)">     \<img src="[https://img.shields.io/badge/VIEW%20REPOSITORY-GitHub-black?style=for-the-badge&logo=github](https://img.shields.io/badge/VIEW%20REPOSITORY-GitHub-black?style=for-the-badge\&logo=github)" alt="GitHub Repository">   \</a>   \<a href="[https://github.com/shahidazam2020-oss/EEG-Seizure-Prediction-Using-Logistic-Regression/archive/refs/heads/main.zip](https://github.com/shahidazam2020-oss/EEG-Seizure-Prediction-Using-Logistic-Regression/archive/refs/heads/main.zip)">     \<img src="[https://img.shields.io/badge/DOWNLOAD-PROJECT%20ZIP-blue?style=for-the-badge&logo=github](https://img.shields.io/badge/DOWNLOAD-PROJECT%20ZIP-blue?style=for-the-badge\&logo=github)" alt="Download Project">   \</a> \</p>
+<p align="center">
+  <a href="https://github.com/shahidazam2020-oss/EEG-Seizure-Prediction-Using-Logistic-Regression">
+    <img src="https://img.shields.io/badge/VIEW_REPOSITORY-GitHub-black?style=for-the-badge&logo=github" alt="View Repository">
+  </a>
+  <a href="https://github.com/shahidazam2020-oss/EEG-Seizure-Prediction-Using-Logistic-Regression/archive/refs/heads/main.zip">
+    <img src="https://img.shields.io/badge/DOWNLOAD-PROJECT_ZIP-blue?style=for-the-badge&logo=github" alt="Download Project">
+  </a>
+</p>
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Python-3.x-blue?style=flat-square&logo=python](https://img.shields.io/badge/Python-3.x-blue?style=flat-square\&logo=python)">   \<img src="[https://img.shields.io/badge/Machine%20Learning-Classification-purple?style=flat-square](https://img.shields.io/badge/Machine%20Learning-Classification-purple?style=flat-square)">   \<img src="[https://img.shields.io/badge/Algorithm-Logistic%20Regression-orange?style=flat-square](https://img.shields.io/badge/Algorithm-Logistic%20Regression-orange?style=flat-square)">   \<img src="[https://img.shields.io/badge/Domain-EEG%20Analysis-green?style=flat-square](https://img.shields.io/badge/Domain-EEG%20Analysis-green?style=flat-square)">   \<img src="[https://img.shields.io/badge/Research-Experimental-red?style=flat-square](https://img.shields.io/badge/Research-Experimental-red?style=flat-square)"> \</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.x-blue?style=flat-square&logo=python" alt="Python">
+  <img src="https://img.shields.io/badge/Machine_Learning-Classification-purple?style=flat-square" alt="Machine Learning">
+  <img src="https://img.shields.io/badge/Algorithm-Logistic_Regression-orange?style=flat-square" alt="Logistic Regression">
+  <img src="https://img.shields.io/badge/Domain-EEG_Analysis-green?style=flat-square" alt="EEG Analysis">
+  <img src="https://img.shields.io/badge/Research-Experimental-red?style=flat-square" alt="Research">
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/github/stars/shahidazam2020-oss/EEG-Seizure-Prediction-Using-Logistic-Regression?style=social](https://img.shields.io/github/stars/shahidazam2020-oss/EEG-Seizure-Prediction-Using-Logistic-Regression?style=social)" alt="GitHub Stars">
-&#x20; \<img src="[https://img.shields.io/github/forks/shahidazam2020-oss/EEG-Seizure-Prediction-Using-Logistic-Regression?style=social](https://img.shields.io/github/forks/shahidazam2020-oss/EEG-Seizure-Prediction-Using-Logistic-Regression?style=social)" alt="GitHub Forks">
-&#x20; \<img src="[https://img.shields.io/github/watchers/shahidazam2020-oss/EEG-Seizure-Prediction-Using-Logistic-Regression?style=social](https://img.shields.io/github/watchers/shahidazam2020-oss/EEG-Seizure-Prediction-Using-Logistic-Regression?style=social)" alt="GitHub Watchers">
-&#x20; \<img src="[https://img.shields.io/github/last-commit/shahidazam2020-oss/EEG-Seizure-Prediction-Using-Logistic-Regression?style=flat-square](https://img.shields.io/github/last-commit/shahidazam2020-oss/EEG-Seizure-Prediction-Using-Logistic-Regression?style=flat-square)" alt="Last Commit">
-\</p>
+<p align="center">
+  <img src="https://img.shields.io/github/stars/shahidazam2020-oss/EEG-Seizure-Prediction-Using-Logistic-Regression?style=social" alt="GitHub Stars">
+  <img src="https://img.shields.io/github/forks/shahidazam2020-oss/EEG-Seizure-Prediction-Using-Logistic-Regression?style=social" alt="GitHub Forks">
+  <img src="https://img.shields.io/github/watchers/shahidazam2020-oss/EEG-Seizure-Prediction-Using-Logistic-Regression?style=social" alt="GitHub Watchers">
+  <img src="https://img.shields.io/github/last-commit/shahidazam2020-oss/EEG-Seizure-Prediction-Using-Logistic-Regression?style=flat-square" alt="Last Commit">
+</p>
 
-\<p align="center">
-&#x20; \<a href="#-research-overview">Overview\</a> •
-&#x20; \<a href="#-objectives">Objectives\</a> •
-&#x20; \<a href="#-dataset">Dataset\</a> •
-&#x20; \<a href="#-methodology">Methodology\</a> •
-&#x20; \<a href="#-experiments">Experiments\</a> •
-&#x20; \<a href="#-results">Results\</a> •
-&#x20; \<a href="#-installation">Installation\</a> •
-&#x20; \<a href="#-contact--professional-profiles">Contact\</a>
-\</p>
+<p align="center">
+  <a href="#-research-overview">Overview</a> •
+  <a href="#-objectives">Objectives</a> •
+  <a href="#-dataset">Dataset</a> •
+  <a href="#-research-methodology">Methodology</a> •
+  <a href="#-experimental-results">Results</a> •
+  <a href="#-installation">Installation</a> •
+  <a href="#-contact--professional-profiles">Contact</a>
+</p>
 
+---
+
+## 📑 Quick Navigation
+
+| Section | Section | Section |
+|---|---|---|
+| [Research Overview](#-research-overview) | [Objectives](#-objectives) | [Dataset](#-dataset) |
+| [Methodology](#-research-methodology) | [Preprocessing](#-data-preprocessing) | [Feature Engineering](#-feature-engineering-and-selection) |
+| [Machine Learning](#-machine-learning-model) | [Experiments](#-experimental-results) | [Technology Stack](#-technology-stack) |
+| [Installation](#-installation) | [Execution](#-execution-guide) | [Contact](#-contact--professional-profiles) |
+
+---
 ---
 
 # 📑 Table of Contents
