@@ -1165,7 +1165,7 @@ I welcome opportunities for academic collaboration, research discussions, and pr
 # 🔗 Contact & Professional Profiles
 
 <p align="center">
-&#x20; <a href="[https://www.linkedin.com/in/shahid-azam-mughal-787b58235](https://www.linkedin.com/in/shahid-azam-mughal-787b58235)">
+<a href="[https://www.linkedin.com/in/shahid-azam-mughal-787b58235](https://www.linkedin.com/in/shahid-azam-mughal-787b58235)">
 &#x20;   <img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn">
 &#x20; </a>
 &#x20; <a href="[https://github.com/shahidazam2020-oss](https://github.com/shahidazam2020-oss)">
