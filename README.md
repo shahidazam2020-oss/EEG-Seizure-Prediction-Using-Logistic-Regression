@@ -1228,7 +1228,7 @@ Your support and academic engagement are appreciated!
 
 ---
 
-\<p align="center">
+<p align="center">
 
 ### 🧠 Advancing EEG Research Through Machine Learning
 
@@ -1238,6 +1238,6 @@ Your support and academic engagement are appreciated!
 
 **Built with ❤️ for Machine Learning and EEG Research**
 
-\<a href="#-eeg-signal-classification-using-machine-learning">⬆️ Back to Top\</a>
+<a href="#-eeg-signal-classification-using-machine-learning">⬆️ Back to Top</a>
 
-\</p>
+\/p>
