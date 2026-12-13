@@ -1125,7 +1125,7 @@ git push origin feature/eeg-research-improvement
 
 ---
 
-# 👨‍💻 About the Author
+# 👨‍💻 About the Developer
 
 ## Shahid Azam
 
