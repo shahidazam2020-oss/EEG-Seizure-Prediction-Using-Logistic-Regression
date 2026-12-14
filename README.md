@@ -174,7 +174,7 @@ This project investigates the application of **Logistic Regression for EEG signa
 
 `y`
 
-For the binary classification experiment:
+**For the binary classification experiment:**
 
 | Target | Description         |
 | ------ | ------------------- |
