@@ -383,7 +383,7 @@ flowchart TD
 
 ## 2. Pipeline B — Statistical Feature Extraction and PCA
 
-This pipeline transforms the original EEG measurements into statistical features before applying dimensionality reduction.
+**This pipeline transforms the original EEG measurements into statistical features before applying dimensionality reduction.**
 
 ### Extracted Statistical Features
 
