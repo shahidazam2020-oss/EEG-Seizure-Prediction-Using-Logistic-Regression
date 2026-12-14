@@ -160,7 +160,7 @@ This project investigates the application of **Logistic Regression for EEG signa
 
 **The EEG dataset contains measurements from multiple EEG electrode channels.**
 
-Examples of available electrode measurements include:
+**Examples of available electrode measurements include:**
 
 `Fp1`, `AF3`, `F3`, `F7`, `FC5`, `C3`, `T7`, `CP5`, `Cz`, `C4`, `T8`, `P4`, `P8`, and `O2`.
 
