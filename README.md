@@ -220,7 +220,7 @@ This project investigates the application of **Logistic Regression for EEG signa
 
 # 🔬 Research Methodology
 
-The study follows an experimental Machine Learning methodology.
+**The study follows an experimental Machine Learning methodology.**
 
 The research framework integrates data exploration, preprocessing, feature transformation, model training, regularization experiments, class imbalance handling, and performance evaluation.
 
