@@ -351,7 +351,7 @@ X_scaled = scaler.fit_transform(X)
 
 ## 1. Pipeline A — Original EEG Feature Processing
 
-This pipeline focuses on preserving the original EEG feature representation.
+**This pipeline focuses on preserving the original EEG feature representation.**
 
 ### Workflow
 
