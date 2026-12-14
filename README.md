@@ -91,7 +91,7 @@ A Comparative Study of Logistic Regression, Data Preprocessing, Feature Engineer
 
 **Electroencephalography (EEG) is a non-invasive technique used to record electrical activity in the human brain. EEG signals provide valuable information for studying neurological conditions and investigating patterns associated with brain activity.**
 
-Machine Learning offers computational approaches for analyzing EEG measurements and identifying patterns that may support classification tasks.
+**Machine Learning offers computational approaches for analyzing EEG measurements and identifying patterns that may support classification tasks.**
 
 This project investigates the application of **Logistic Regression for EEG signal classification**, focusing on how preprocessing strategies, feature engineering, dimensionality reduction, regularization, and class imbalance handling influence model performance.
 
