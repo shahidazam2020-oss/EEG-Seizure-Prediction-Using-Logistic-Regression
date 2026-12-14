@@ -294,7 +294,7 @@ df = df.fillna(df.mean())
 
 ## 2. Feature Standardization
 
-Feature standardization is performed using `StandardScaler`.
+**Feature standardization is performed using `StandardScaler`.**
 
 ```python
 from sklearn.preprocessing import StandardScaler
