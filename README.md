@@ -379,7 +379,7 @@ flowchart TD
 
 ### Research Purpose
 
-To investigate whether retaining the original EEG feature structure after preprocessing provides useful information for classification.
+**To investigate whether retaining the original EEG feature structure after preprocessing provides useful information for classification.**
 
 ## 2. Pipeline B — Statistical Feature Extraction and PCA
 
