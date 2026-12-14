@@ -185,7 +185,7 @@ This project investigates the application of **Logistic Regression for EEG signa
 
 ## 3. 📈 EEG Eye State Dataset
 
-The EEG Eye State dataset contains 14,980 observations and 14 EEG measurement features.
+**The EEG Eye State dataset contains 14,980 observations and 14 EEG measurement features.**
 
 The target variable is:
 
