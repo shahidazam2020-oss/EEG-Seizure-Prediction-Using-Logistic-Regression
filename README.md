@@ -433,7 +433,7 @@ flowchart TD
 
 **Class imbalance can influence the ability of a classification algorithm to identify observations belonging to different classes.**
 
-The research investigates three approaches to understand their effects on classification performance.
+**The research investigates three approaches to understand their effects on classification performance.**
 
 ## 1. 🔵 Synthetic Minority Oversampling Technique (SMOTE)
 
