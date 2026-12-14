@@ -491,7 +491,7 @@ flowchart TD
 
 ## Logistic Regression
 
-Logistic Regression is the primary supervised learning algorithm investigated in this research.
+**Logistic Regression is the primary supervised learning algorithm investigated in this research.**
 
 It is commonly used for binary classification problems and estimates the probability that an observation belongs to a particular class.
 
