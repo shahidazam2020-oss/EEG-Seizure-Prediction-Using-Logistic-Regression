@@ -101,7 +101,7 @@ This project investigates the application of **Logistic Regression for EEG signa
 
 ### 🧠 Research Focus
 
-> Investigating the influence of data preprocessing, feature representation, regularization, and class imbalance handling on Logistic Regression-based EEG classification.
+> **Investigating the influence of data preprocessing, feature representation, regularization, and class imbalance handling on Logistic Regression-based EEG classification.**
 
 ## 📌 Research Highlights
 
