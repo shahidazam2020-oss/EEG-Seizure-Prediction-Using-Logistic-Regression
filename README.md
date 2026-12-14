@@ -95,7 +95,7 @@ A Comparative Study of Logistic Regression, Data Preprocessing, Feature Engineer
 
 This project investigates the application of **Logistic Regression for EEG signal classification**, focusing on how preprocessing strategies, feature engineering, dimensionality reduction, regularization, and class imbalance handling influence model performance.
 
-The study compares alternative feature-processing pipelines and evaluates different experimental configurations to understand their impact on classification performance.
+**The study compares alternative feature-processing pipelines and evaluates different experimental configurations to understand their impact on classification performance.**
 
 The research also investigates how regularization strength affects model behavior and how class imbalance techniques influence F1 Score and Precision-Recall AUC.
 
