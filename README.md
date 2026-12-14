@@ -280,7 +280,7 @@ flowchart TD
 
 ## 1. Missing Value Handling
 
-Mean imputation is used to handle missing numerical values.
+**Mean imputation is used to handle missing numerical values.**
 
 ```python
 df = df.fillna(df.mean())
