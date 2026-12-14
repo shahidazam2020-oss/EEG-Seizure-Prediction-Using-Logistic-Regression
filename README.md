@@ -345,7 +345,7 @@ X_scaled = scaler.fit_transform(X)
 
 # 🔍 Feature Engineering and Selection
 
-Feature representation is an important component of the research.
+**Feature representation is an important component of the research.**
 
 Two experimental pipelines are investigated to understand how alternative feature-processing approaches influence Logistic Regression performance.
 
