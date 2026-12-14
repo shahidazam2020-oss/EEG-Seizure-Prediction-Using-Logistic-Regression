@@ -330,7 +330,7 @@ X_scaled = scaler.fit_transform(X)
 
 ## 4. Data Preparation
 
-The preprocessing workflow prepares the EEG measurements for feature transformation and model development.
+**The preprocessing workflow prepares the EEG measurements for feature transformation and model development.**
 
 | Component                | Research Purpose                   |
 | ------------------------ | ---------------------------------- |
