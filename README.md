@@ -347,7 +347,7 @@ X_scaled = scaler.fit_transform(X)
 
 **Feature representation is an important component of the research.**
 
-Two experimental pipelines are investigated to understand how alternative feature-processing approaches influence Logistic Regression performance.
+**Two experimental pipelines are investigated to understand how alternative feature-processing approaches influence Logistic Regression performance.**
 
 ## 1. Pipeline A — Original EEG Feature Processing
 
