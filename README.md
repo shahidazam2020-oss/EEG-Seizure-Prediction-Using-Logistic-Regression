@@ -124,7 +124,7 @@ This project investigates the application of **Logistic Regression for EEG signa
 
 # 🎯 Objectives
 
-The primary objectives of this research include:
+**The primary objectives of this research include:**
 
 - 🧠 Investigating EEG datasets using Python.
 - 📊 Exploring EEG signal measurements and their characteristics.
