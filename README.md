@@ -276,7 +276,7 @@ flowchart TD
 
 **Data preprocessing is an essential stage in EEG signal analysis because the quality and representation of input measurements can influence machine learning performance.**
 
-The project investigates the following preprocessing components.
+**The project investigates the following preprocessing components.**
 
 ## 1. Missing Value Handling
 
