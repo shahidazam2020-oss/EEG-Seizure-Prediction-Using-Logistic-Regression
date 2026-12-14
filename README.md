@@ -1126,7 +1126,6 @@ git push origin feature/eeg-research-improvement
 ---
 
 # 👨‍💻 About the Developer
-
 ## Shahid Azam
 
 ### Computer Science Researcher | Artificial Intelligence | Machine Learning
@@ -1161,7 +1160,6 @@ My research focuses on developing and evaluating intelligent systems that can ex
 I welcome opportunities for academic collaboration, research discussions, and professional networking.
 
 # 🔗 Contact & Professional Profiles
-
 <p align="center">
   <a href="https://www.linkedin.com/in/shahid-azam-mughal-787b58235">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
