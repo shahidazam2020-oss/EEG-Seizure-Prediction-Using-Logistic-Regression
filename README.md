@@ -523,7 +523,7 @@ y_pred = model.predict(X_test)
 
 ## 🔀 Training and Testing
 
-The documented experimental configuration uses an 80:20 stratified train-test split.
+**The documented experimental configuration uses an 80:20 stratified train-test split.**
 
 ```python
 from sklearn.model_selection import train_test_split
