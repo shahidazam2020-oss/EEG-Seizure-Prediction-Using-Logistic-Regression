@@ -97,7 +97,7 @@ This project investigates the application of **Logistic Regression for EEG signa
 
 **The study compares alternative feature-processing pipelines and evaluates different experimental configurations to understand their impact on classification performance.**
 
-The research also investigates how regularization strength affects model behavior and how class imbalance techniques influence F1 Score and Precision-Recall AUC.
+**The research also investigates how regularization strength affects model behavior and how class imbalance techniques influence F1 Score and Precision-Recall AUC.**
 
 ### 🧠 Research Focus
 
