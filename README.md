@@ -89,7 +89,7 @@ A Comparative Study of Logistic Regression, Data Preprocessing, Feature Engineer
 
 # 🌟 Research Overview
 
-Electroencephalography (EEG) is a non-invasive technique used to record electrical activity in the human brain. EEG signals provide valuable information for studying neurological conditions and investigating patterns associated with brain activity.
+**Electroencephalography (EEG) is a non-invasive technique used to record electrical activity in the human brain. EEG signals provide valuable information for studying neurological conditions and investigating patterns associated with brain activity.**
 
 Machine Learning offers computational approaches for analyzing EEG measurements and identifying patterns that may support classification tasks.
 
