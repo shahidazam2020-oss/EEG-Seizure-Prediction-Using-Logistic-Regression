@@ -457,7 +457,7 @@ Class weighting adjusts the importance assigned to different classes during mode
 
 ## 3. 🟢 Random Undersampling
 
-Random undersampling reduces the number of observations belonging to the majority class.
+**Random undersampling reduces the number of observations belonging to the majority class.**
 
 ### Research Purpose
 
