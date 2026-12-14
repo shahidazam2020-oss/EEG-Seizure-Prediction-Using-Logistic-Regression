@@ -1160,8 +1160,6 @@ My research focuses on developing and evaluating intelligent systems that can ex
 
 I welcome opportunities for academic collaboration, research discussions, and professional networking.
 
----
-
 # 🔗 Contact & Professional Profiles
 
 <p align="center">
@@ -1184,6 +1182,7 @@ I welcome opportunities for academic collaboration, research discussions, and pr
     <img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail">
   </a>
 </p>
+
 ---
 
 # ⚠️ Important Research Disclaimer
