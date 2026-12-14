@@ -314,7 +314,7 @@ X_scaled = scaler.fit_transform(X)
 
 ## 3. EEG Signal Smoothing
 
-Rolling-window smoothing is investigated to reduce short-term fluctuations in EEG measurements.
+**Rolling-window smoothing is investigated to reduce short-term fluctuations in EEG measurements.**
 
 ### Rolling Window Configuration
 
