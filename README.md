@@ -437,7 +437,7 @@ flowchart TD
 
 ## 1. 🔵 Synthetic Minority Oversampling Technique (SMOTE)
 
-SMOTE generates synthetic observations for the minority class using existing minority-class samples.
+**SMOTE generates synthetic observations for the minority class using existing minority-class samples.**
 
 ### Research Purpose
 
