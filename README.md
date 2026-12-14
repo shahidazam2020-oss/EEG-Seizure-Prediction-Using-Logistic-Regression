@@ -497,7 +497,7 @@ flowchart TD
 
 ### Mathematical Representation
 
-The logistic function is represented as:
+**The logistic function is represented as:**
 
 ```math
 P(y=1|x)=\frac{1}{1+e^{-z}}
