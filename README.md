@@ -551,7 +551,7 @@ X_train, X_test, y_train, y_test = train_test_split(
 
 # ⚙️ Regularization and Model Optimization
 
-Regularization is investigated to understand how controlling model complexity influences classification performance.
+**Regularization is investigated to understand how controlling model complexity influences classification performance.**
 
 The research examines three regularization approaches.
 
