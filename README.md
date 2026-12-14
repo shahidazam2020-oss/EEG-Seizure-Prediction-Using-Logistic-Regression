@@ -170,7 +170,7 @@ This project investigates the application of **Logistic Regression for EEG signa
 
 **This dataset contains 11,500 observations with 178 signal-related features.**
 
-The target variable is:
+**The target variable is:**
 
 `y`
 
