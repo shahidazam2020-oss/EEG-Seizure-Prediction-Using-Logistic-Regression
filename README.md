@@ -164,7 +164,7 @@ This project investigates the application of **Logistic Regression for EEG signa
 
 `Fp1`, `AF3`, `F3`, `F7`, `FC5`, `C3`, `T7`, `CP5`, `Cz`, `C4`, `T8`, `P4`, `P8`, and `O2`.
 
-These measurements provide numerical representations of EEG activity for exploratory analysis and feature-processing experiments.
+**These measurements provide numerical representations of EEG activity for exploratory analysis and feature-processing experiments.**
 
 ## 2. ⚡ Epileptic Seizure Recognition Dataset
 
