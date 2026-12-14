@@ -431,7 +431,7 @@ flowchart TD
 
 # ⚖️ Class Imbalance Handling
 
-Class imbalance can influence the ability of a classification algorithm to identify observations belonging to different classes.
+**Class imbalance can influence the ability of a classification algorithm to identify observations belonging to different classes.**
 
 The research investigates three approaches to understand their effects on classification performance.
 
