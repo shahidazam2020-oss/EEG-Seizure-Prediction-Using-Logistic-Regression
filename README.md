@@ -181,7 +181,7 @@ This project investigates the application of **Logistic Regression for EEG signa
 | 0      | Non-seizure classes |
 | 1      | Seizure class       |
 
-The dataset supports investigation of classification patterns associated with seizure and non-seizure observations.
+**The dataset supports investigation of classification patterns associated with seizure and non-seizure observations.**
 
 ## 3. 📈 EEG Eye State Dataset
 
