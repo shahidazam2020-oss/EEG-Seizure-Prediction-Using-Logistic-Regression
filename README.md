@@ -146,7 +146,7 @@ This project investigates the application of **Logistic Regression for EEG signa
 
 # 📊 Dataset
 
-The project examines three EEG-related datasets for signal analysis and classification experiments.
+**The project examines three EEG-related datasets for signal analysis and classification experiments.**
 
 ## 📌 Dataset Information
 
