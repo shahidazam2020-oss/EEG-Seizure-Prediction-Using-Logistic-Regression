@@ -447,7 +447,7 @@ SMOTE generates synthetic observations for the minority class using existing min
 
 ## 2. 🟣 Class Weighting
 
-Class weighting adjusts the importance assigned to different classes during model training.
+**Class weighting adjusts the importance assigned to different classes during model training.**
 
 ### Research Purpose
 
