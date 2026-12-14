@@ -310,7 +310,7 @@ X_scaled = scaler.fit_transform(X)
 - Reduce the influence of different numerical ranges.
 - Prepare features for Logistic Regression and PCA.
 
-For a leakage-safe implementation, the scaler should be fitted using training data only and then applied to validation and testing data.
+**For a leakage-safe implementation, the scaler should be fitted using training data only and then applied to validation and testing data.**
 
 ## 3. EEG Signal Smoothing
 
