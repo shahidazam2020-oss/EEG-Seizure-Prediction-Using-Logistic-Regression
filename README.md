@@ -425,7 +425,7 @@ flowchart TD
 
 ### Comparative Research Purpose
 
-The two pipelines are compared to investigate whether original EEG feature representation or statistical feature compression produces better classification performance.
+**The two pipelines are compared to investigate whether original EEG feature representation or statistical feature compression produces better classification performance.**
 
 ---
 
