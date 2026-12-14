@@ -483,7 +483,7 @@ flowchart TD
 
 ### Important Research Consideration
 
-SMOTE and undersampling should be applied only to training data. Applying resampling before separating training and testing data can introduce data leakage and produce misleading performance estimates.
+**SMOTE and undersampling should be applied only to training data. Applying resampling before separating training and testing data can introduce data leakage and produce misleading performance estimates.**
 
 ---
 
