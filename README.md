@@ -168,7 +168,7 @@ This project investigates the application of **Logistic Regression for EEG signa
 
 ## 2. ⚡ Epileptic Seizure Recognition Dataset
 
-This dataset contains 11,500 observations with 178 signal-related features.
+**This dataset contains 11,500 observations with 178 signal-related features.**
 
 The target variable is:
 
