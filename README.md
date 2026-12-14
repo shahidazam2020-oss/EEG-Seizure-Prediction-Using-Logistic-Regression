@@ -326,7 +326,7 @@ X_scaled = scaler.fit_transform(X)
 
 **Research Purpose:**
 
-Investigate whether smoothing can improve the feature representation used during classification.
+**Investigate whether smoothing can improve the feature representation used during classification.**
 
 ## 4. Data Preparation
 
