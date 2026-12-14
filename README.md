@@ -158,7 +158,7 @@ This project investigates the application of **Logistic Regression for EEG signa
 
 ## 1. 🧠 EEG Dataset
 
-The EEG dataset contains measurements from multiple EEG electrode channels.
+**The EEG dataset contains measurements from multiple EEG electrode channels.**
 
 Examples of available electrode measurements include:
 
