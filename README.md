@@ -587,7 +587,7 @@ X_train, X_test, y_train, y_test = train_test_split(
 
 ## 🔬 Underfitting and Overfitting Investigation
 
-The regularization parameter `C` is investigated to understand its influence on model behavior.
+**The regularization parameter `C` is investigated to understand its influence on model behavior.**
 
 ### Experimental Results
 
