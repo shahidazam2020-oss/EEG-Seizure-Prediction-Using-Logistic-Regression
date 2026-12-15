@@ -565,7 +565,7 @@ X_train, X_test, y_train, y_test = train_test_split(
 
 **L2 regularization penalizes the squared values of model coefficients.**
 
-It helps control coefficient magnitude and model complexity.
+**It helps control coefficient magnitude and model complexity.**
 
 ## 3. Elastic Net Regularization
 
