@@ -657,7 +657,7 @@ F1=2\times\frac{Precision\times Recall}{Precision+Recall}
 
 **F1 Score provides a balance between precision and recall, while PR AUC evaluates precision-recall behavior across classification thresholds.**
 
-These metrics provide additional information about the model's ability to identify positive-class observations.
+**These metrics provide additional information about the model's ability to identify positive-class observations.**
 
 ---
 
