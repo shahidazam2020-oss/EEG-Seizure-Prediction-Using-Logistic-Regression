@@ -655,7 +655,7 @@ F1=2\times\frac{Precision\times Recall}{Precision+Recall}
 
 **Accuracy alone may not provide sufficient information when evaluating classification problems involving class imbalance.**
 
-F1 Score provides a balance between precision and recall, while PR AUC evaluates precision-recall behavior across classification thresholds.
+**F1 Score provides a balance between precision and recall, while PR AUC evaluates precision-recall behavior across classification thresholds.**
 
 These metrics provide additional information about the model's ability to identify positive-class observations.
 
