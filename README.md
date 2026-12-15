@@ -557,7 +557,7 @@ X_train, X_test, y_train, y_test = train_test_split(
 
 ## 1. L1 Regularization
 
-L1 regularization penalizes the absolute values of model coefficients.
+**L1 regularization penalizes the absolute values of model coefficients.**
 
 It can reduce less useful coefficients toward zero and provide a form of feature selection.
 
