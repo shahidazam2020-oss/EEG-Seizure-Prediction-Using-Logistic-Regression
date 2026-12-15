@@ -571,7 +571,7 @@ X_train, X_test, y_train, y_test = train_test_split(
 
 **Elastic Net combines L1 and L2 regularization.**
 
-It incorporates characteristics of both approaches.
+**It incorporates characteristics of both approaches.**
 
 ### 📊 Regularization Comparison
 
