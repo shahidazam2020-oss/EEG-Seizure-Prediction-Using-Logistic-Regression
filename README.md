@@ -583,7 +583,7 @@ X_train, X_test, y_train, y_test = train_test_split(
 
 **Best Reported Approach: L1 Regularization**
 
-L1 produced the highest reported accuracy and F1 Score among the three regularization configurations.
+**L1 produced the highest reported accuracy and F1 Score among the three regularization configurations.**
 
 ## 🔬 Underfitting and Overfitting Investigation
 
