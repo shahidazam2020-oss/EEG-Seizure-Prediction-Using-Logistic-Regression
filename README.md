@@ -600,7 +600,7 @@ X_train, X_test, y_train, y_test = train_test_split(
 
 **The experiments demonstrate that changing regularization strength can substantially influence classification performance.**
 
-A larger `C` value corresponds to weaker regularization in scikit-learn's Logistic Regression implementation.
+**A larger `C` value corresponds to weaker regularization in scikit-learn's Logistic Regression implementation.**
 
 The higher reported score at `C = 1000` should not automatically be interpreted as proof of better generalization. Training and testing performance should be examined separately to establish whether overfitting is occurring.
 
