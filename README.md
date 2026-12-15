@@ -553,7 +553,7 @@ X_train, X_test, y_train, y_test = train_test_split(
 
 **Regularization is investigated to understand how controlling model complexity influences classification performance.**
 
-The research examines three regularization approaches.
+**The research examines three regularization approaches.**
 
 ## 1. L1 Regularization
 
