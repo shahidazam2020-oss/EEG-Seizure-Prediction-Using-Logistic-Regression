@@ -663,7 +663,7 @@ F1=2\times\frac{Precision\times Recall}{Precision+Recall}
 
 # 🏆 Experimental Results
 
-The experiments investigate the effects of feature representation, regularization strength, and class imbalance handling on Logistic Regression classification performance.
+**The experiments investigate the effects of feature representation, regularization strength, and class imbalance handling on Logistic Regression classification performance.**
 
 ## 1. 📊 Overall Feature Pipeline Comparison
 
