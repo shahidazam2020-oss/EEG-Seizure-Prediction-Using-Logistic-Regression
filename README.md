@@ -653,7 +653,7 @@ F1=2\times\frac{Precision\times Recall}{Precision+Recall}
 
 ## ❤️ Why F1 Score and PR AUC Matter
 
-Accuracy alone may not provide sufficient information when evaluating classification problems involving class imbalance.
+**Accuracy alone may not provide sufficient information when evaluating classification problems involving class imbalance.**
 
 F1 Score provides a balance between precision and recall, while PR AUC evaluates precision-recall behavior across classification thresholds.
 
