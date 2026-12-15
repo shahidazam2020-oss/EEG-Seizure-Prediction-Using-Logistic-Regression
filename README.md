@@ -608,7 +608,7 @@ X_train, X_test, y_train, y_test = train_test_split(
 
 # 📊 Evaluation Metrics
 
-The project evaluates classification performance using three primary metrics.
+**The project evaluates classification performance using three primary metrics.**
 
 | Metric      | Research Purpose                               |
 | ----------- | ---------------------------------------------- |
