@@ -598,7 +598,7 @@ X_train, X_test, y_train, y_test = train_test_split(
 
 ### Research Interpretation
 
-The experiments demonstrate that changing regularization strength can substantially influence classification performance.
+**The experiments demonstrate that changing regularization strength can substantially influence classification performance.**
 
 A larger `C` value corresponds to weaker regularization in scikit-learn's Logistic Regression implementation.
 
