@@ -932,7 +932,7 @@ shahid-assignment(1).ipynb
 
 **Reproducibility is an important aspect of experimental machine learning research.**
 
-This repository documents the experimental methodology, feature-processing configurations, classification algorithm, and reported results.
+**This repository documents the experimental methodology, feature-processing configurations, classification algorithm, and reported results.**
 
 ## 📚 Available Resources
 
