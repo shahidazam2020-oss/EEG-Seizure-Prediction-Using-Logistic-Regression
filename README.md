@@ -746,7 +746,7 @@ F1=2\times\frac{Precision\times Recall}{Precision+Recall}
 
 # 🔬 Research Contributions
 
-The main contributions of this experimental project include:
+**The main contributions of this experimental project include:**
 
 - 🧠 Investigation of multiple EEG-related datasets.
 - 🧹 Application of data preprocessing techniques.
