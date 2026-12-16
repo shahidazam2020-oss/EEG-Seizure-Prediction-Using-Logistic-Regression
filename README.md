@@ -774,7 +774,7 @@ F1=2\times\frac{Precision\times Recall}{Precision+Recall}
 
 # 🛠️ Technology Stack
 
-The project uses Python-based scientific computing and machine learning libraries.
+**The project uses Python-based scientific computing and machine learning libraries.**
 
 ## 📚 Libraries and Tools
 
