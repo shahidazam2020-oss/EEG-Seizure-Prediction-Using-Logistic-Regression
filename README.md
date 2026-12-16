@@ -676,7 +676,7 @@ F1=2\times\frac{Precision\times Recall}{Precision+Recall}
 
 **Pipeline A outperformed Pipeline B across all three reported evaluation metrics.**
 
-This suggests that aggressive feature compression may discard useful information from the original EEG measurements.
+**This suggests that aggressive feature compression may discard useful information from the original EEG measurements.**
 
 ## 2. ⚙️ Underfitting and Overfitting Comparison
 
