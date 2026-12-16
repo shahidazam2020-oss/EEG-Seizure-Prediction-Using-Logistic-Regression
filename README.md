@@ -732,7 +732,7 @@ F1=2\times\frac{Precision\times Recall}{Precision+Recall}
 
 ## 💡 Overall Research Conclusion
 
-The experiments demonstrate that preprocessing and feature representation are important factors in EEG classification.
+**The experiments demonstrate that preprocessing and feature representation are important factors in EEG classification.**
 
 Preserving the original EEG feature structure produced better results than the statistical feature extraction and PCA pipeline evaluated in this study.
 
