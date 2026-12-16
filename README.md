@@ -828,7 +828,7 @@ EEG-Seizure-Prediction-Using-Logistic-Regression/
 
 # 💻 Installation
 
-Follow these instructions to set up the project locally.
+**Follow these instructions to set up the project locally.**
 
 ## 1. Clone Repository
 
