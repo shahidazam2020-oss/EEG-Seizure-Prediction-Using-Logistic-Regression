@@ -734,7 +734,7 @@ F1=2\times\frac{Precision\times Recall}{Precision+Recall}
 
 **The experiments demonstrate that preprocessing and feature representation are important factors in EEG classification.**
 
-Preserving the original EEG feature structure produced better results than the statistical feature extraction and PCA pipeline evaluated in this study.
+**Preserving the original EEG feature structure produced better results than the statistical feature extraction and PCA pipeline evaluated in this study.**
 
 L1 regularization achieved the strongest reported performance among the tested regularization configurations.
 
