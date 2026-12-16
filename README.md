@@ -687,7 +687,7 @@ F1=2\times\frac{Precision\times Recall}{Precision+Recall}
 
 ### Key Observation
 
-The reported experiments show that regularization strength has an important influence on classification results.
+**The reported experiments show that regularization strength has an important influence on classification results.**
 
 ## 3. 🔬 Regularization Comparison
 
