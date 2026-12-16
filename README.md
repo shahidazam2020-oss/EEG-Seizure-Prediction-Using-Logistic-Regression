@@ -736,7 +736,7 @@ F1=2\times\frac{Precision\times Recall}{Precision+Recall}
 
 **Preserving the original EEG feature structure produced better results than the statistical feature extraction and PCA pipeline evaluated in this study.**
 
-L1 regularization achieved the strongest reported performance among the tested regularization configurations.
+**L1 regularization achieved the strongest reported performance among the tested regularization configurations.**
 
 The class imbalance experiments also demonstrated that different balancing strategies can produce similar results while affecting F1 Score and PR AUC differently.
 
