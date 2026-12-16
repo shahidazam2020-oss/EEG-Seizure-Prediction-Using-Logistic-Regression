@@ -699,7 +699,7 @@ F1=2\times\frac{Precision\times Recall}{Precision+Recall}
 
 ### Key Observation
 
-L1 regularization achieved the highest reported accuracy and F1 Score among the investigated regularization methods.
+**L1 regularization achieved the highest reported accuracy and F1 Score among the investigated regularization methods.**
 
 ## 4. ⚖️ Class Imbalance Comparison
 
