@@ -804,7 +804,7 @@ F1=2\times\frac{Precision\times Recall}{Precision+Recall}
 
 # 📁 Repository Structure
 
-The currently visible GitHub repository contains the following resources:
+**The currently visible GitHub repository contains the following resources:**
 
 ```text
 EEG-Seizure-Prediction-Using-Logistic-Regression/
