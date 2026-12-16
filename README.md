@@ -904,7 +904,7 @@ shahid-assignment(1).ipynb
 
 ## 3. Configure Dataset Paths
 
-Ensure the EEG datasets are available and update any original Kaggle dataset paths if running the notebook locally.
+**Ensure the EEG datasets are available and update any original Kaggle dataset paths if running the notebook locally.**
 
 ## 4. Execute Notebook
 
