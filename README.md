@@ -930,7 +930,7 @@ shahid-assignment(1).ipynb
 
 # 🔁 Reproducibility & Research Transparency
 
-Reproducibility is an important aspect of experimental machine learning research.
+**Reproducibility is an important aspect of experimental machine learning research.**
 
 This repository documents the experimental methodology, feature-processing configurations, classification algorithm, and reported results.
 
