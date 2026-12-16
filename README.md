@@ -882,7 +882,7 @@ Extract the following archive:
 Major Assignment.rar
 ```
 
-Use an archive extraction utility to access the notebook and supporting project materials.
+**Use an archive extraction utility to access the notebook and supporting project materials.**
 
 ---
 
