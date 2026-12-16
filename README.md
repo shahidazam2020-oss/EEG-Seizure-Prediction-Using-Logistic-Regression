@@ -908,7 +908,7 @@ shahid-assignment(1).ipynb
 
 ## 4. Execute Notebook
 
-Run the notebook cells sequentially.
+**Run the notebook cells sequentially.**
 
 ### 📊 Expected Research Workflow
 
