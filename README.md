@@ -740,7 +740,7 @@ F1=2\times\frac{Precision\times Recall}{Precision+Recall}
 
 **The class imbalance experiments also demonstrated that different balancing strategies can produce similar results while affecting F1 Score and PR AUC differently.**
 
-These findings highlight the importance of systematic preprocessing, feature representation, model configuration, and multi-metric evaluation when developing machine learning approaches for EEG data.
+**These findings highlight the importance of systematic preprocessing, feature representation, model configuration, and multi-metric evaluation when developing machine learning approaches for EEG data.**
 
 ---
 
