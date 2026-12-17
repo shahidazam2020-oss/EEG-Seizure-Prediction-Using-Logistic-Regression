@@ -978,7 +978,7 @@ shahid-assignment(1).ipynb
 
 ## 💡 Research Implications
 
-These limitations highlight the need for:
+**These limitations highlight the need for:**
 
 - Independent EEG datasets.
 - More advanced signal-processing techniques.
