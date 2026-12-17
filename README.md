@@ -992,7 +992,7 @@ shahid-assignment(1).ipynb
 
 # 🚀 Future Research Directions
 
-Potential directions for extending this research include:
+**Potential directions for extending this research include:**
 
 - 🧠 Investigating advanced EEG signal-processing techniques.
 - 📊 Exploring time-domain and frequency-domain features.
