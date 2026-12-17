@@ -963,7 +963,7 @@ shahid-assignment(1).ipynb
 
 # ⚠️ Research Limitations
 
-Although this project investigates multiple approaches to EEG classification, several limitations should be considered.
+**Although this project investigates multiple approaches to EEG classification, several limitations should be considered.**
 
 | Limitation                  | Description                                                                            |
 | --------------------------- | -------------------------------------------------------------------------------------- |
