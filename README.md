@@ -1155,7 +1155,7 @@ My academic and research interests focus on exploring intelligent technologies, 
 
 ### 🎯 Research Focus
 
-My research focuses on developing and evaluating intelligent systems that can extract meaningful patterns from data and support evidence-based analytical approaches.
+**My research focuses on developing and evaluating intelligent systems that can extract meaningful patterns from data and support evidence-based analytical approaches.**
 
 I welcome opportunities for academic collaboration, research discussions, and professional networking.
 
