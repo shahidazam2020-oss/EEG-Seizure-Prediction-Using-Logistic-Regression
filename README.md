@@ -1024,7 +1024,7 @@ flowchart LR
     style H fill:#16a34a,color:#fff
 ```
 
-*These are proposed future research activities, not completed implementations.*
+**These are proposed future research activities, not completed implementations.**
 
 ---
 
