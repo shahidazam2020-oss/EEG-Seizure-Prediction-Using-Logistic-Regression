@@ -1185,7 +1185,7 @@ My academic and research interests focus on exploring intelligent technologies, 
 
 # ⚠️ Important Research Disclaimer
 
-This project is intended exclusively for educational, academic, and experimental research purposes.
+**This project is intended exclusively for educational, academic, and experimental research purposes.**
 
 The machine learning experiments presented in this repository are not clinically validated seizure prediction or diagnostic systems.
 
