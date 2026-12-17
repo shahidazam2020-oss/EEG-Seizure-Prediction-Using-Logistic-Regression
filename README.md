@@ -1057,7 +1057,7 @@ flowchart LR
 
 # 📚 How to Cite This Research
 
-If you use, discuss, or reference this project in academic work, please provide appropriate attribution.
+**If you use, discuss, or reference this project in academic work, please provide appropriate attribution.**
 
 ### 📖 Project Citation
 
