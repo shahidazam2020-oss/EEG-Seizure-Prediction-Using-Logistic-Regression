@@ -1087,7 +1087,7 @@ flowchart LR
 
 # 🤝 Contributions
 
-Contributions, suggestions, and constructive feedback are welcome!
+**Contributions, suggestions, and constructive feedback are welcome!**
 
 This repository aims to support academic knowledge sharing and further research in EEG signal analysis and machine learning.
 
