@@ -1193,7 +1193,7 @@ My academic and research interests focus on exploring intelligent technologies, 
 
 **They should not be interpreted as evidence of clinical effectiveness or used to make medical decisions.**
 
-Independent validation using appropriate clinical datasets and expert evaluation would be necessary before considering any real-world healthcare application.
+**Independent validation using appropriate clinical datasets and expert evaluation would be necessary before considering any real-world healthcare application.**
 
 ---
 
