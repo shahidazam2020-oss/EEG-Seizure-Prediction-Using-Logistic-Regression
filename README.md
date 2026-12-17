@@ -1187,7 +1187,7 @@ My academic and research interests focus on exploring intelligent technologies, 
 
 **This project is intended exclusively for educational, academic, and experimental research purposes.**
 
-The machine learning experiments presented in this repository are not clinically validated seizure prediction or diagnostic systems.
+**The machine learning experiments presented in this repository are not clinically validated seizure prediction or diagnostic systems.**
 
 The reported results are specific to the datasets and experimental configurations used in this project.
 
