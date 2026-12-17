@@ -1189,7 +1189,7 @@ My academic and research interests focus on exploring intelligent technologies, 
 
 **The machine learning experiments presented in this repository are not clinically validated seizure prediction or diagnostic systems.**
 
-The reported results are specific to the datasets and experimental configurations used in this project.
+**The reported results are specific to the datasets and experimental configurations used in this project.**
 
 They should not be interpreted as evidence of clinical effectiveness or used to make medical decisions.
 
