@@ -1081,7 +1081,7 @@ flowchart LR
 }
 ```
 
-*This is a provisional project citation, not a verified journal publication record.*
+**This is a provisional project citation, not a verified journal publication record.**
 
 ---
 
