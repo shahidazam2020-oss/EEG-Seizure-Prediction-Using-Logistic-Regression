@@ -957,7 +957,7 @@ shahid-assignment(1).ipynb
 - Record all evaluation metrics.
 - Maintain consistent feature transformations.
 
-> Reproducibility depends on using the same datasets, preprocessing procedures, feature configurations, random seeds, and model settings.
+> **Reproducibility depends on using the same datasets, preprocessing procedures, feature configurations, random seeds, and model settings.**
 
 ---
 
