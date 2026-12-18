@@ -1132,7 +1132,7 @@ git push origin feature/eeg-research-improvement
 
 **I am Shahid Azam, a Computer Science researcher with an academic specialization in Artificial Intelligence.**
 
-My academic and research interests focus on exploring intelligent technologies, machine learning methodologies, predictive systems, and emerging Artificial Intelligence applications.
+**My academic and research interests focus on exploring intelligent technologies, machine learning methodologies, predictive systems, and emerging Artificial Intelligence applications.**
 
 ### 🎓 Academic Background
 
