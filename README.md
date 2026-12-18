@@ -1203,7 +1203,7 @@ My academic and research interests focus on exploring intelligent technologies, 
 
 **No formal license is currently specified for the project.**
 
-Please provide appropriate attribution when referencing or discussing the research.
+**Please provide appropriate attribution when referencing or discussing the research.**
 
 Any third-party datasets remain subject to their original licensing and usage conditions.
 
