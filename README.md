@@ -1201,7 +1201,7 @@ My academic and research interests focus on exploring intelligent technologies, 
 
 **This repository contains academic and experimental research materials.**
 
-No formal license is currently specified for the project.
+**No formal license is currently specified for the project.**
 
 Please provide appropriate attribution when referencing or discussing the research.
 
