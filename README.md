@@ -1199,7 +1199,7 @@ My academic and research interests focus on exploring intelligent technologies, 
 
 # 📜 License
 
-This repository contains academic and experimental research materials.
+**This repository contains academic and experimental research materials.**
 
 No formal license is currently specified for the project.
 
