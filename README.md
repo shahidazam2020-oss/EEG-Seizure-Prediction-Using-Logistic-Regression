@@ -1220,7 +1220,7 @@ My academic and research interests focus on exploring intelligent technologies, 
 - 🤝 Participate in academic discussions.
 - 🔗 Share this repository with your academic network.
 
-Your support and academic engagement are appreciated!
+**Your support and academic engagement are appreciated!**
 
 ---
 
