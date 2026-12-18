@@ -1205,7 +1205,7 @@ My academic and research interests focus on exploring intelligent technologies, 
 
 **Please provide appropriate attribution when referencing or discussing the research.**
 
-Any third-party datasets remain subject to their original licensing and usage conditions.
+**Any third-party datasets remain subject to their original licensing and usage conditions.**
 
 ---
 
